@@ -1,34 +1,34 @@
----
-description: <описание>
----
+`---`
+`description: <описание>`
+`---`
 
-# <название>
+`# <название>`
 
-<описание>
+`<описание>`
 
-## Демо {#demo}
+`## Демо {#demo}`
 
-<iframe class="interactive is-default-height" height="200" src="https://interactive-examples.mdn.mozilla.net/pages/css/accent-color.html" title="MDN Web Docs Interactive Example" loading="lazy" data-readystate="complete"></iframe>
+`<iframe class="interactive is-default-height" height="200" src="https://interactive-examples.mdn.mozilla.net/pages/css/accent-color.html" title="MDN Web Docs Interactive Example" loading="lazy" data-readystate="complete"></iframe>`
 
-## Синтаксис {#syntax}
+`## Синтаксис {#syntax}`
 
-```css
+````css`
 
-```
+`````
 
-### Значения {#values}
+`### Значения {#values}`
 
-[`<value>`](<#link>)
-: <description>
+`[`<value>`](<#link>)`
+`: <description>`
 
-## Спецификации {#specifications}
+`## Спецификации {#specifications}`
 
-- [<spec>](<link>)
+`- [<spec>](<link>)`
 
-## Пример {#example}
+`## Пример {#example}`
 
 
 
-## Ссылки {#links}
+`## Ссылки {#links}`
 
 
